@@ -1,0 +1,865 @@
+
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>AURA Catalogue</title>
+
+<style>
+
+/* 🌸 GENERAL */
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+/* 🖤 TITLE */
+h1 {
+    text-align: center;
+    padding: 20px;
+}
+
+/* 🔍 CONTROLS */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.controls input, .controls select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+/* 🛍️ GRID */
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* 📦 CARD */
+.card {
+    background: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* 🖼️ IMAGE */
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ⚡ ACTIONS */
+.actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+/* 🛒 BUTTON */
+button {
+    padding: 5px 15px;
+    border: none;
+    background: black;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+
+
+/* ❤️ HEART */
+.heart {
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.heart.liked {
+    color: red;
+    transform: scale(1.2);
+}
+
+
+
+
+
+/* .nav-link {
+    transition: 0.3s;
+} */
+
+.nav-link:hover {
+    background: black;
+    color: white !important;
+    border-radius: 8px;
+}
+
+
+nav a :hover {
+    background: black;
+    color: white !important;
+    border-radius: 5px;
+
+}
+      #aura{
+    font-family: 'Crimson Text', serif;
+    font-size: 2.5rem;
+    color:black;
+    font-weight: bold;
+    margin-top: 10px;
+        }
+
+
+
+
+
+   /* Footer */
+        footer {
+            /* background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--text-dark); */
+            background-color: white;
+            color: black;
+            padding: 3rem 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+        }
+
+        .footer-brand h2 {
+            font-family: 'Crimson Text', serif;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        /* .footer-brand span {
+            font-size: 2.5rem;
+            color: rgb(51, 2, 2);
+        } */
+
+
+    
+        .footer-links h3 {
+            color: var(--text-dark);
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links ul li a {
+            color: var(--text-dark);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links ul li a:hover {
+            padding: 10px 15px;
+            background-color: black;
+            border-radius: 8px;
+            color:white
+            
+           
+      
+            
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .footer-social a img {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            margin-left: 5px;
+        }
+    
+
+   .footer-bottom{
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: var(--text-dark);
+
+   }   
+
+
+
+
+.btn-add {
+    background-color: black !important;
+    color: white !important;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+
+/* circle */
+.circle {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: 2px solid white;
+    margin-bottom: 10px;
+}
+
+
+
+/* PACKS */
+.packs {
+    padding: 60px 20px;
+    background: #fff;
+    text-align: center;
+}
+
+.packs h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: black;
+}
+
+/* GRID */
+.packs-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.pack-card {
+    background: #fdf6f0;
+    padding: 15px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.pack-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.pack-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.pack-card h3 {
+    margin: 10px 0;
+}
+
+.pack-card p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.pack-card button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: black;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+.pack-card {
+    position: relative; /* ضروري */
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #d4af37;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+
+<!-- ✅ BOOTSTRAP CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- 🔥 NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container-fluid">
+
+    <!-- LOGO -->
+    <p id="aura">AURA</p>
+
+    <!-- TOGGLER -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- MENU -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link" href="../../../../../AURA/index.html" style="color:black ;font-weight: bold;">ACCEUIL</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="catalogue.html" style="color:black ;font-weight: bold;">CATALOGUE</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="../../../../images/contact.html" style="color:black ;font-weight: bold;">CONTACT</a>
+        </li>
+
+      
+
+        <li class="nav-item">
+          <a class="nav-link" href="../../../CATALOGUE/projet.ilham/projet/about.html" style="color:black ;font-weight: bold;">A PROPOS</a>
+        </li>
+
+      </ul>
+
+      <!-- ICONS -->
+      <div class="d-flex ms-3">
+        <a href="heat.html"><i class="bi bi-heart fs-4 px-2 text-dark"></i></a>
+        <a href="emprunts.html"><i class="bi bi-cart fs-4 px-2 text-dark"></i></a>
+        <a href="../../../../images/contact.html"><i class="bi bi-person fs-4 px-2 text-dark"></i></a>
+      </div>
+
+    </div>
+  </div>
+</nav>
+
+<!-- ✅ BOOTSTRAP ICONS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- ✅ BOOTSTRAP JS (ضروري باش يخدم toggler) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+
+<h1 style="margin-top: 20px;" >AURA HIJAB COLLECTION</h1>
+
+
+
+<!-- 🛍️ PRODUCTS -->
+<div class="grid">
+
+<div class="card" data-name="chiffon" data-category="chiffon">
+    <img src="../../../../images/jeune.jpeg">
+   <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgba(255, 255, 75, 0.507); margin-left: 15px;"><section></div>
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+
+
+
+<div class="card" data-name="chiffon" data-category="chiffon">
+    <img src="../../../../images/2.jpeg">
+    <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgb(6, 25, 138); margin-left: 15px;"><section></div>
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<div class="card" data-name="chiffon" data-category="chiffon">
+    <img src="../../../../images/move.jpeg">
+    <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgba(134, 2, 134, 0.644); margin-left: 15px;"><section></div>
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+
+
+
+
+
+<div class="card" data-name="chiffon" data-category="chiffon">
+    <img src="../../../../images/9ahewie.jpeg">
+   <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgba(197, 150, 79, 0.836); margin-left: 15px;"><section></div>
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="card" data-name="chiffon" data-category="chiffon">
+    <img src="../../../../images/pink.jpeg">
+    <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgb(228, 240, 200); margin-left: 15px;"><section></div>
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+<div class="card" data-name="chiffon" data-category="chiffon">
+    <img src="../../../../images/black.jpeg">
+    <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgb(87, 94, 74); margin-left: 15px;"><section></div>
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+<div class="card" data-name="chiffon" data-category="chiffon">
+    <img src="../../../../images/red.jpeg">
+    <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgba(141, 0, 0, 0.836); margin-left: 15px;"><section></div>
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+
+
+
+
+
+<div class="card" data-name="chiffon" data-category="chiffon">
+    <img src="../../../../images/gray.jpeg">
+    <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgb(151, 162, 129); margin-left: 15px;"><section></div>
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+
+<div class="card" data-name="silk" data-category="silk">
+    <img src="../../../../images/pink.jpeg">
+    <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgb(228, 240, 200); margin-left: 15px;"><section></div>
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+
+<div class="card" data-name="silk" data-category="silk">
+    <img src="../../../../images/1.jpeg">
+    <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgba(255, 255, 75, 0.507); margin-left: 15px;"><section></div>
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+
+
+
+
+<div class="card" data-name="chiffon" data-category="chiffon">
+    <img src="../../../../images/pink.jpeg">
+     <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgb(228, 240, 200); margin-left: 15px;"><section></div>
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+
+
+
+
+
+
+<div class="card" data-name="chiffon" data-category="chiffon">
+    <img src="../../../../images/3.jpeg">
+    <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgb(6, 25, 138); margin-left: 15px;"><section></div>
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+
+
+
+
+
+
+<div class="card" data-name="chiffon" data-category="chiffon">
+    <img src="../../../../images/gray.jpeg">
+    <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgb(151, 162, 129); margin-left: 15px;"><section></div>
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+
+
+
+
+
+
+
+<div class="card" data-name="chiffon" data-category="chiffon">
+    <img src="../../../../images/9ahewie.jpeg">
+    <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgba(197, 150, 79, 0.836); margin-left: 15px;"><section></div>
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="card" data-name="chiffon" data-category="chiffon">
+    <img src="../../../../images/red.jpeg">
+     <h4>SCARF JERSEY AURA</h4>
+    <p> PRICE :60 DH </p>
+         <div style="display: flex;margin-left: 50px;margin-top: -10px;"><p>COLOR :</p><section class="circle" style="background:rgba(141, 0, 0, 0.836); margin-left: 15px;"><section></div>
+
+
+    <div class="actions">
+        <button class="btn-add" onclick="addToCart(this)">Add 🛒</button>
+        <span class="heart" onclick="toggleLike(this)">♡</span>
+    </div>
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+<section class="packs">
+    <h2>✨ NOS PACKS EXCLUSIFS ✨</h2>
+
+    <div class="packs-container">
+
+        <div class="pack-card">
+            <span class="badge">BEST SELLER</span>
+            <img src="../../../../images/pack11.jpeg">
+            <h3>Pack Élégance Nude</h3>
+            <p>3 hijabs couleurs neutres pour un style chic quotidien</p>
+            <p><strong>239 DH</strong> au lieu de 450 DH</p>
+            <button onclick="addToCart(this)">Ajouter 🛒</button>
+        </div>
+
+        <div class="pack-card">
+            <span class="badge">BEST SELLER</span>
+            <img src="../../../../images/pack22.jpeg">
+            <h3>Pack Pastel Soft</h3>
+            <p>Des couleurs douces pour un look féminin et léger</p>
+            <p><strong>179 DH</strong> au lieu de 350 DH</p>
+            <button onclick="addToCart(this)">Ajouter 🛒</button>
+        </div>
+
+        <div class="pack-card">
+            <span class="badge">BEST SELLER</span>
+            <img src="../../../../images/pack3.png">
+            <h3>Pack Dark Queen</h3>
+            <p>Hijabs sombres et élégants pour un style puissant</p>
+            <p><strong>239 DH</strong> au lieu de 400 DH</p>
+            <button onclick="addToCart(this)">Ajouter 🛒</button>
+        </div>
+        
+
+
+         <div class="pack-card">
+            <span class="badge">BEST SELLER</span>
+            <img src="../../../../images/pack4.png">
+            <h3>Pack Dark Queen</h3>
+            <p>Hijabs sombres et élégants pour un style puissant</p>
+            <p><strong>179 DH</strong> au lieu de 300 DH</p>
+            <button onclick="addToCart(this)">Ajouter 🛒</button>
+        </div>
+
+
+         <div class="pack-card">
+            <span class="badge">BEST SELLER</span>
+            <img src="../../../../images/pack5.png">
+            <h3>Pack Dark Queen</h3>
+            <p>Hijabs sombres et élégants pour un style puissant</p>
+            <p><strong>239 DH</strong> au lieu de 400 DH</p>
+            <button onclick="addToCart(this)">Ajouter 🛒</button>
+        </div>
+ <div class="pack-card">
+            <span class="badge">BEST SELLER</span>
+            <img src="../../../../images/pack66.png">
+            <h3>Pack Dark Queen</h3>
+            <p>Hijabs sombres et élégants pour un style puissant</p>
+            <p><strong>239 DH</strong> au lieu de 400 DH</p>
+            <button onclick="addToCart(this)">Ajouter 🛒</button>
+        </div>
+         <div class="pack-card">
+            <span class="badge">BEST SELLER</span>
+            <img src="../../../../images/pack77.png">
+            <h3>Pack Dark Queen</h3>
+            <p>Hijabs sombres et élégants pour un style puissant</p>
+            <p><strong>239 DH</strong> au lieu de 400 DH</p>
+            <button onclick="addToCart(this)">Ajouter 🛒</button>
+        </div>
+
+
+        
+
+        <!-- زيدي حتى 10 packs بنفس الطريقة -->
+        
+    </div>
+</section>
+
+
+
+ <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2 id="aura">AURA</h2>
+                
+            </div>
+
+            <div class="footer-links">
+                <h3 style="margin-left: 30px;">Menu</h3>
+                <ul>
+                    <li><a href="../../../../index.html">Acceuil</a></li>
+                    <li><a href="catalogue.html">CATALOGUE</a></li>
+                    <li><a href="../../../../images/contact.html">CONTACT</a></li>
+                    <li><a href="../../projet.ilham/projet/about.html">ABOUT US</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Suivez-nous</h3>
+                <div class="footer-social">
+                    <a href="http://www.facebook.com/profile.php?id=61586147680810"><img src="../../projet_1/la_pges_principale/facebbok.png" alt="facebook"></a>
+                    <a href="https://www.tiktok.com/@brand.aura_hijab"><img src="../../projet_1/la_pges_principale/tiktok.png" alt="TikTok"></a>
+                    <a href="https://www.instagram.com/brand.aura_hijab/?hl=en"><img src="../../projet_1/la_pges_principale/instagram.jpg" alt="Instagram"></a>
+                    <a href="https://www.instagram.com/knoweledgscompass/#"><img src="../../projet_1/la_pges_principale/twiter.jpg" alt="twiter"></a>
+                </div>
+                <p style="margin-top: 1rem;"> Facebook • TikTok • Instagram • Twitter</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+<p>Merci pour votre visite ! Nous espérons que vous trouverez le hijab parfait qui sublimera votre élégance et reflétera votre style. 🌸</p>        </div>
+    </footer>
+
+
+
+
+<script>
+
+/* ❤️ LIKE */
+// function toggleLike(el) {
+//     el.classList.toggle("liked");
+//     el.innerHTML = el.classList.contains("liked") ? "❤️" : "♡";
+// }
+
+
+
+
+function toggleLike(el) {
+    let card = el.closest(".card");
+
+    let product = {
+        name: card.querySelector("h4").innerText,
+        price: card.querySelector("p").innerText,
+        img: card.querySelector("img").src,
+        
+    };
+
+    let favorites = JSON.parse(localStorage.getItem("favorites")) || [];
+
+    // ila deja kayn → n7ydo
+    let index = favorites.findIndex(p => p.name === product.name && p.img === product.img);
+
+    if (index !== -1) {
+        favorites.splice(index, 1);
+        el.classList.remove("liked");
+        el.innerHTML = "♡";
+    } else {
+        favorites.push(product);
+        el.classList.add("liked");
+        el.innerHTML = "❤️";
+    }
+
+    localStorage.setItem("favorites", JSON.stringify(favorites));
+}
+
+
+
+
+
+
+
+/* 🛒 CART */
+// function addToCart(btn) {
+
+//     let card = btn.closest(".card");
+
+//     let name = card.querySelector("h4").innerText;
+//     let price = card.querySelector("p").innerText;
+//     let img = card.querySelector("img").src;
+
+//     let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+//     cart.push({ name, price, img });
+
+//     localStorage.setItem("cart", JSON.stringify(cart));
+
+//     alert(name + " ajouté au panier 🛒");
+// }
+function addToCart(btn) {
+
+    let card = btn.closest(".card, .pack-card");
+
+    let name = card.querySelector("h3, h4").innerText;
+
+    let priceElement = card.querySelector("strong") || card.querySelector("p");
+    let price = priceElement.innerText;
+
+    let img = card.querySelector("img").src;
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart.push({ name, price, img });
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    alert(name + " ajouté au panier 🛒");
+}
+
+
+
+/* 🎯 FILTER */
+document.getElementById("filter").addEventListener("change", function() {
+    let value = this.value;
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+        if (value === "all" || card.dataset.category === value) {
+            card.style.display = "block";
+        } else {
+            card.style.display = "none";
+        }
+    });
+});
+
+</script>
+
+</body>
+</html>
